@@ -1,4 +1,4 @@
-#  
+#  ultimate Alfred for macOS Extension | cloud backup + markdown support offers the most advanced Alfred for macOS extension, with cloud backup and markdown support. Ideal for
 
 
 
